@@ -1,0 +1,71 @@
+name: 🐛 Bug report
+description: Something in SQLitePad isn't working as expected
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please fill in the details below.
+        **Don't attach private databases** — share only what's needed to reproduce.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear description of the bug, and what you expected to happen instead.
+      placeholder: When I open a .db file with a BLOB column, …
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can someone else trigger this?
+      placeholder: |
+        1. Open a database with …
+        2. Click on …
+        3. See error …
+    validations:
+      required: true
+  - type: input
+    id: sqlitepad-version
+    attributes:
+      label: SQLitePad version
+      description: See the Extensions panel in VS Code (e.g. 0.1.0).
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: vscode-version
+    attributes:
+      label: VS Code version
+      description: Help → About (e.g. 1.96.0).
+      placeholder: "1.96.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - macOS
+        - Linux
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: database-shape
+    attributes:
+      label: Database details (optional)
+      description: Anything relevant about the database — WAL mode, table size, column types, views, etc. No need to attach the file.
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Errors / logs (optional)
+      description: Any error text, or output from Help → Toggle Developer Tools → Console.
+      render: shell
+    validations:
+      required: false

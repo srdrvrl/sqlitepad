@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 Marketplace Q&A
+    url: https://marketplace.visualstudio.com/items?itemName=SerdarVural.sqlitepad&ssr=false#qna
+    about: Ask a usage question on the VS Code Marketplace.
+  - name: 📧 Email the maintainer
+    url: mailto:serdarvural94@gmail.com
+    about: For private or security-sensitive matters.
+  - name: 🌐 SQLitePad website
+    url: https://serdarvural.dev/sqlitepad
+    about: Features, screenshots, and changelog.
